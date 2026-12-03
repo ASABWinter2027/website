@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ASABWinter2027</title>
-  <!-- Pico.css: modern look, neat typography -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <link rel="stylesheet" href="https://cdn.simplecss.org/simple.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
@@ -51,11 +51,20 @@
     </p>
 
     <h2>Plenary speakers</h2>
-    <ul>
-      <li>Lindelani Makuya, University of the Witwatersrand</li>
-      <li>Joel Munier, French National Centre for Scientific Research</li>
-      <li>David Jacoby, Lancaster University</li>
-    </ul>
+    <div class="people">
+      <div class="person">
+        <img src="images/lindelani.jpg" alt="Lindelani Makuya">
+        <p><strong>Lindelani Makuya</strong><br>University of the Witwatersrand</p>
+      </div>
+      <div class="person">
+        <img src="images/joel.jpg" alt="Joel Munier">
+        <p><strong>Joel Munier</strong><br>French National Centre for Scientific Research</p>
+      </div>
+      <div class="person">
+        <img src="images/david.jpg" alt="David Jacoby">
+        <p><strong>David Jacoby</strong><br>Lancaster University</p>
+      </div>
+    </div>
 
     <h2>Organisers</h2>
     <ul>
@@ -66,3 +75,26 @@
   </main>
 </body>
 </html>
+
+style.css
+
+Replace everything in your existing style.css with this. Simple.css already handles the fonts, colours and header, so the old rules aren't needed:
+
+css
+.people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.person {
+  width: 200px;
+  text-align: center;
+}
+
+.person img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+}
