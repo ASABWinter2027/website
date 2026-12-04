@@ -8,7 +8,7 @@ layout: default
   <img src="images/bullshark.jpg" alt="Describe the third photo">
 </div>
 
-**Venue:** Edinburgh
+**Venue:** Edinburgh Royal College of Physicians
 
 **Date:** December 2027
 
