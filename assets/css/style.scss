@@ -93,3 +93,16 @@ nav ul { font-size: 16px !important; }
 @media (max-width: 1060px) {
   section { max-width: 800px; }
 }
+
+/* Bigger subtitle (desktop and tablet) */
+@media (min-width: 721px) {
+  header p {
+    font-size: 26px !important;
+    line-height: 34px !important;
+  }
+
+  /* Push the bar and the main panel down to make room */
+  #banner { top: 127px !important; }
+  section { margin-top: 202px !important; }
+  nav { top: 232px !important; }
+}
