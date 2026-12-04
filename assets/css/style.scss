@@ -1,0 +1,75 @@
+scss
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Page background (outside the main panel) */
+body {
+  background: #2f5d3a;
+  background-image: none;
+  color: #2b3a2e;
+}
+
+/* Main panel */
+.wrapper {
+  background: #f6f3ea;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Sidebar / header */
+header {
+  background: #2f5d3a;
+  background-image: none;
+}
+header h1,
+header p,
+header a {
+  color: #f6f3ea;
+}
+
+/* Main content text and headings */
+section {
+  color: #2b3a2e;
+}
+section h1,
+section h2,
+section h3,
+section h4 {
+  color: #2f5d3a;
+}
+
+/* Links */
+a {
+  color: #b8741a;
+}
+a:hover {
+  color: #8a5412;
+}
+
+/* Photos in the speaker section */
+section img {
+  border: 3px solid #d98f2b;
+}
+
+/* Horizontal rules and borders */
+hr {
+  border-color: #d98f2b;
+}
+
+/* Buttons (e.g. "View on GitHub") */
+.btn,
+.btn:visited {
+  background: #d98f2b;
+  color: #ffffff;
+}
+.btn:hover {
+  background: #b8741a;
+}
+
+/* Footer */
+footer,
+footer p,
+footer a {
+  color: #5c6b5e;
+}
