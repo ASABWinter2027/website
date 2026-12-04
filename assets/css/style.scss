@@ -106,3 +106,46 @@ nav ul { font-size: 16px !important; }
   section { margin-top: 202px !important; }
   nav { top: 232px !important; }
 }
+
+/* Logo and social links under the contents list */
+.side-links { display: none; }
+
+@media (min-width: 1280px) {
+  .side-links {
+    display: block;
+    position: fixed;
+    top: 340px;
+    left: 50%;
+    margin-left: -630px;
+    width: 200px;
+  }
+  .side-links .side-logo {
+    width: 160px;
+    height: auto;
+    margin-bottom: 16px;
+  }
+  .side-links ul {
+    list-style: none !important;
+    list-style-image: none !important;
+    margin: 0;
+    padding: 0;
+  }
+  .side-links li {
+    margin: 0 0 10px;
+  }
+  .side-links a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #2f5d3a !important;
+    font-size: 16px;
+  }
+  .side-links a:hover {
+    color: #a8621a !important;
+  }
+  .side-links svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+  }
+}
