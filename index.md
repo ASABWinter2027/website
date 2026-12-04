@@ -26,6 +26,8 @@ layout: default
   <img src="images/bullshark.jpg" alt="Describe the third photo">
 </div>
 
+## Conference Details
+
 **Theme:** Exploring the continuum of social complexity using understudied species
 
 **Venue:** Edinburgh Royal College of Physicians
@@ -60,7 +62,7 @@ The meeting is free, but the venue’s capacity is limited and so registration i
 ## Organisers
 
 - Matthew Silk, University of Edinburgh
-- Erin Siracusa, University of Edinburgh
+- Erin Siracusa, University of Edinburgh & University of Exeter
 - Kirsty MacLeod, Bangor University
 
 <style>
