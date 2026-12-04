@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-<img class="header-logo" src="images/logo.png" alt="ASAB Winter Conference 2027 logo">
+<img class="header-logo" src="images/logo.jpeg" alt="ASAB Winter Conference 2027 logo">
 <div class="side-links">
   <img class="side-logo" src="images/logo.jpeg" alt="ASAB Winter Conference 2027 logo">
   <ul>
