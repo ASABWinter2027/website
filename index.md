@@ -2,9 +2,9 @@
 layout: default
 ---
 
-**Venue:** [Add venue]
+**Venue:** Edinburgh
 
-**Date:** [Add dates]
+**Date:** December 2027
 
 Interactions with conspecifics are a ubiquitous part of almost every organism’s daily life. Ecologists and evolutionary biologists have long appreciated that organisms living in stable groups engage in these interactions daily, with important consequences for behaviour and fitness. However, sociality exists on a continuum, from species we typically think of as solitary, through those exhibiting fission-fusion dynamics, to highly integrated eusocial societies, while many other species engage in important interspecific interactions that resist simple categorisation.
 
