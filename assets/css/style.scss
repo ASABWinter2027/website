@@ -119,11 +119,15 @@ nav ul { font-size: 16px !important; }
     margin-left: -630px;
     width: 200px;
   }
-  .side-links .side-logo {
-    width: 160px;
-    height: auto;
-    margin-bottom: 16px;
-  }
+  .side-links .side-logo { 
+    width: 160px; 
+    height: 160px; 
+    object-fit: cover; 
+    border-radius: 50%; 
+    border: 1px solid #e6e3d8; 
+    background: #ffffff; 
+    margin-bottom: 16px; }
+
   .side-links ul {
     list-style: none !important;
     list-style-image: none !important;
