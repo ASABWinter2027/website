@@ -21,7 +21,7 @@ This conference will showcase research on social interactions across the full sp
   </div>
   <div class="person">
     <img src="images/joel.jpg" alt="Joël Munier">
-    <p><strong>Joel Munier</strong><br>French National Centre for Scientific Research</p>
+    <p><strong>Joël Munier</strong><br>French National Centre for Scientific Research</p>
   </div>
   <div class="person">
     <img src="images/david.jpg" alt="David Jacoby">
@@ -40,3 +40,5 @@ This conference will showcase research on social interactions across the full sp
   .person { width: 200px; text-align: center; }
   .person img { width: 200px; height: 200px; object-fit: cover; border-radius: 50%; }
 </style>
+
+
