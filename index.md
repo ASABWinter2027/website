@@ -3,9 +3,9 @@ layout: default
 ---
 
 <div class="photo-row">
-  <img src="images/banner1.jpg" alt="Describe the first photo">
-  <img src="images/banner2.jpg" alt="Describe the second photo">
-  <img src="images/banner3.jpg" alt="Describe the third photo">
+  <img src="images/karoorat.jpg" alt="Describe the first photo">
+  <img src="images/earwig.jpg" alt="Describe the second photo">
+  <img src="images/bullshark.jpg" alt="Describe the third photo">
 </div>
 
 **Venue:** Edinburgh
