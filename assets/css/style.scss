@@ -68,3 +68,41 @@ nav ul a {
 nav ul a:hover {
   color: #a8621a !important;
 }
+
+/* Bigger text */
+body {
+  font-size: 17px !important;
+  line-height: 28px !important;
+}
+h2 { font-size: 28px !important; }
+h3 { font-size: 21px !important; line-height: 28px !important; }
+nav ul { font-size: 16px !important; }
+
+/* Wider panel (large screens only) */
+@media (min-width: 1280px) {
+  .wrapper { width: 820px; }
+  section { width: 760px; }
+
+  /* Move the other elements to match the wider panel */
+  #banner { margin-right: -467px; }
+  nav { width: 200px; margin-left: -630px; }
+  footer { margin-left: -610px; }
+}
+
+/* Slightly wider panel on smaller screens too */
+@media (max-width: 1060px) {
+  section { max-width: 800px; }
+}
+
+/* Bigger conference title (desktop and tablet) */
+@media (min-width: 721px) {
+  header h1 {
+    font-size: 54px !important;
+    line-height: 64px !important;
+  }
+
+  /* Push the bar and the main panel down to make room */
+  #banner { top: 131px !important; }
+  section { margin-top: 206px !important; }
+  nav { top: 236px !important; }
+}
