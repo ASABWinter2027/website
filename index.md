@@ -20,7 +20,7 @@ This conference will showcase research on social interactions across the full sp
     <p><strong>Lindelani Makuya</strong><br>University of the Witwatersrand</p>
   </div>
   <div class="person">
-    <img src="images/joel.jpg" alt="Joel Munier">
+    <img src="images/joel.jpg" alt="Joël Munier">
     <p><strong>Joel Munier</strong><br>French National Centre for Scientific Research</p>
   </div>
   <div class="person">
