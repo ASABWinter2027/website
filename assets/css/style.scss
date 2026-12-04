@@ -3,72 +3,79 @@
 
 @import "{{ site.theme }}";
 
-/* Page background (outside the main panel) */
-body {
-  background: #2f5d3a;
-  background-image: none;
-  color: #2b3a2e;
+/* Cream page background, so the green header stands out */
+html, body {
+  background: #f3efe3 !important;
+  background-image: none !important;
+  color: #2b3a2e !important;
+}
+
+/* Title banner */
+header {
+  background: #2f5d3a !important;
+  background-image: none !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3) !important;
+}
+header h1 {
+  color: #f6f3ea !important;
+  text-shadow: none !important;
+}
+header p {
+  color: #d9e4d3 !important;
+  text-shadow: none !important;
+}
+
+/* Bar under the title: darker green with an amber button */
+#banner {
+  background: #234a2d !important;
+  border-color: #1b3a23 !important;
+}
+#banner .button {
+  background: #d98f2b !important;
+  border-color: #b8741a !important;
+  color: #ffffff !important;
+  box-shadow: none !important;
+}
+#banner .button:hover {
+  background: #e5a043 !important;
+}
+#banner #logo {
+  opacity: 0.6;
 }
 
 /* Main panel */
-.wrapper {
-  background: #f6f3ea;
-  box-shadow: 0 0 20px rgba(0, 0, 0, 0.25);
-}
-
-/* Sidebar / header */
-header {
-  background: #2f5d3a;
-  background-image: none;
-}
-header h1,
-header p,
-header a {
-  color: #f6f3ea;
-}
-
-/* Main content text and headings */
 section {
-  color: #2b3a2e;
+  background: #ffffff !important;
+  border: 1px solid #ddd6c2 !important;
+  color: #2b3a2e !important;
 }
-section h1,
-section h2,
-section h3,
-section h4 {
-  color: #2f5d3a;
+section h1, section h2, section h3, section h4 {
+  color: #2f5d3a !important;
 }
 
 /* Links */
 a {
-  color: #b8741a;
+  color: #a8621a !important;
 }
 a:hover {
-  color: #8a5412;
+  color: #7a4510 !important;
 }
 
-/* Photos in the speaker section */
-section img {
-  border: 3px solid #d98f2b;
+/* Contents list on the left */
+nav ul a {
+  color: #2f5d3a !important;
+}
+nav ul a:hover {
+  color: #a8621a !important;
 }
 
-/* Horizontal rules and borders */
-hr {
-  border-color: #d98f2b;
-}
+Make sure there's only one source of colours
 
-/* Buttons (e.g. "View on GitHub") */
-.btn,
-.btn:visited {
-  background: #d98f2b;
-  color: #ffffff;
-}
-.btn:hover {
-  background: #b8741a;
-}
+Open index.md. Your <style> block at the bottom should now contain only the photo rules (the .people, .person and .person img lines), not the colour rules I gave in my last message. If both are in place, they'll fight each other:
 
-/* Footer */
-footer,
-footer p,
-footer a {
-  color: #5c6b5e;
-}
+html
+<style>
+  .people { display: flex; flex-wrap: wrap; gap: 24px; }
+  .person { width: 200px; text-align: center; }
+  .person img { width: 200px; height: 200px; object-fit: cover; border-radius: 50%; border: 3px solid #d98f2b; }
+</style>
