@@ -2,6 +2,12 @@
 layout: default
 ---
 
+<div class="photo-row">
+  <img src="images/banner1.jpg" alt="Describe the first photo">
+  <img src="images/banner2.jpg" alt="Describe the second photo">
+  <img src="images/banner3.jpg" alt="Describe the third photo">
+</div>
+
 **Venue:** Edinburgh
 
 **Date:** December 2027
@@ -39,6 +45,6 @@ This conference will showcase research on social interactions across the full sp
   .people { display: flex; flex-wrap: wrap; gap: 24px; }
   .person { width: 200px; text-align: center; }
   .person img { width: 200px; height: 200px; object-fit: cover; border-radius: 50%; }
+  .photo-row { display: flex; gap: 10px; margin-bottom: 24px; }
+  .photo-row img { flex: 1; min-width: 0; height: 180px; object-fit: cover; border-radius: 6px; }
 </style>
-
-
