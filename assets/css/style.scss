@@ -68,14 +68,3 @@ nav ul a {
 nav ul a:hover {
   color: #a8621a !important;
 }
-
-Make sure there's only one source of colours
-
-Open index.md. Your <style> block at the bottom should now contain only the photo rules (the .people, .person and .person img lines), not the colour rules I gave in my last message. If both are in place, they'll fight each other:
-
-html
-<style>
-  .people { display: flex; flex-wrap: wrap; gap: 24px; }
-  .person { width: 200px; text-align: center; }
-  .person img { width: 200px; height: 200px; object-fit: cover; border-radius: 50%; border: 3px solid #d98f2b; }
-</style>
