@@ -47,7 +47,7 @@ The meeting is free, but the venue’s capacity is limited and so registration i
 <div class="people">
   <div class="person">
     <a href="https://joelmeunier.wixsite.com/researchpage/my-group"><img src="images/joel.jpg" alt="Joël Munier"></a>
-    <p><strong><a href="https://SPEAKER-2-WEBSITE">Joel Munier</a></strong><br>French National Centre for Scientific Research</p>
+    <p><strong><a href="https://SPEAKER-2-WEBSITE">Joël Munier</a></strong><br>French National Centre for Scientific Research</p>
   </div>
     <div class="person">
     <a href="https://SPEAKER-1-WEBSITE"><img src="images/lindelani.jpg" alt="Lindelani Makuya"></a>
