@@ -61,13 +61,14 @@ The meeting is free, but the venue’s capacity is limited and so registration i
 
 ## Organisers
 
-- Matthew Silk, University of Edinburgh
-- Erin Siracusa, University of Edinburgh & University of Exeter
-- Kirsty MacLeod, Bangor University
+- [Matthew Silk](https://mattjsilk.weebly.com/), University of Edinburgh
+- [Erin Siracusa](https://erinsiracusa.weebly.com/),, University of Edinburgh & University of Exeter
+- [Kirsty MacLeod](https://www.bangor.ac.uk/staff/sens/kirsty-macleod-571963/en), Bangor University
 
 <style>
   .people { display: flex; flex-wrap: wrap; gap: 24px; }
   .person { width: 200px; text-align: center; }
+  .person strong a { font-weight: 700 !important; }
   .person img { width: 200px; height: 200px; object-fit: cover; border-radius: 50%; }
   .photo-row { display: flex; gap: 10px; margin-bottom: 24px; }
   .photo-row img { flex: 1; min-width: 0; height: 180px; object-fit: cover; border-radius: 6px; }
