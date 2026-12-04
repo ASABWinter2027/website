@@ -94,15 +94,15 @@ nav ul { font-size: 16px !important; }
   section { max-width: 800px; }
 }
 
-/* Bigger conference title (desktop and tablet) */
+/* Bigger subtitle (desktop and tablet) */
 @media (min-width: 721px) {
-  header h1 {
-    font-size: 54px !important;
-    line-height: 64px !important;
+  header p {
+    font-size: 26px !important;
+    line-height: 34px !important;
   }
 
   /* Push the bar and the main panel down to make room */
-  #banner { top: 131px !important; }
-  section { margin-top: 206px !important; }
-  nav { top: 236px !important; }
+  #banner { top: 127px !important; }
+  section { margin-top: 202px !important; }
+  nav { top: 232px !important; }
 }
