@@ -47,15 +47,15 @@ The meeting is free, but the venue’s capacity is limited and so registration i
 <div class="people">
   <div class="person">
     <a href="https://joelmeunier.wixsite.com/researchpage/my-group"><img src="images/joel.jpg" alt="Joël Munier"></a>
-    <p><strong><a href="https://SPEAKER-2-WEBSITE">Joël Munier</a></strong><br>French National Centre for Scientific Research</p>
+    <p><strong><a href="https://joelmeunier.wixsite.com/researchpage/my-group">Joël Munier</a></strong><br>French National Centre for Scientific Research</p>
   </div>
     <div class="person">
-    <a href="https://SPEAKER-1-WEBSITE"><img src="images/lindelani.jpg" alt="Lindelani Makuya"></a>
+    <a href="https://www.stripedmouse.com/lindelani-makuya.html"><img src="images/lindelani.jpg" alt="Lindelani Makuya"></a>
     <p><strong><a href="https://www.stripedmouse.com/lindelani-makuya.html">Lindelani Makuya</a></strong><br>University of the Witwatersrand & French National Centre for Scientific Research</p>
   </div>
   <div class="person">
     <a href="https://www.lancaster.ac.uk/lec/about-us/people/david-jacoby"><img src="images/david.jpg" alt="David Jacoby - Outreach Lecture"></a>
-    <p><strong><a href="https://SPEAKER-3-WEBSITE">David Jacoby</a></strong><br>Lancaster University</p>
+    <p><strong><a href="https://www.lancaster.ac.uk/lec/about-us/people/david-jacoby">David Jacoby</a></strong><br>Lancaster University</p>
   </div>
 </div>
 
