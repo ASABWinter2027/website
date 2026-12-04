@@ -18,12 +18,14 @@ Social interactions outside of classic model systems are not limited to aggregat
 
 This conference will showcase research on social interactions across the full spectrum of sociality, bringing together work on a range of taxa, with an emphasis on those rarely studied. Talks will cover territoriality, interspecies and non-kin cooperation, fission-fusion dynamics, and mating interactions.
 
+The meeting is free, but the venue’s capacity is limited and so registration is essential.
+
 ## Plenary speakers
 
 <div class="people">
   <div class="person">
     <img src="images/lindelani.jpg" alt="Lindelani Makuya">
-    <p><strong>Lindelani Makuya</strong><br>University of the Witwatersrand</p>
+    <p><strong>Lindelani Makuya</strong><br>University of the Witwatersrand & French National Centre for Scientific Research</p>
   </div>
   <div class="person">
     <img src="images/joel.jpg" alt="Joël Munier">
